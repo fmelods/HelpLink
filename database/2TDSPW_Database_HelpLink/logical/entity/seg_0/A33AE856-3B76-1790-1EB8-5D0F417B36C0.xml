@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A33AE856-3B76-1790-1EB8-5D0F417B36C0" name="TB_ENDERECO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:09:57 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_ENDERECO" id="5975F49C-A673-C76D-5B3D-31E27A8643AF">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:10:08 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="LOGRADOURO" id="4F81CC15-7FDD-94BF-786B-29034F26FC26">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:10:25 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NUMERO" id="9DC1D9E7-4A65-73AF-3BAC-5453076BE6B0">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:24:44 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CEP" id="DD6012AB-3E52-1A0F-9AC5-612322EDFB4F">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:25:09 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="COMPLEMENTO" id="E17C811B-B060-F884-496E-A445C8CC7899">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:24:57 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_BAIRRO" id="E647AFDC-7515-D772-D025-52AF85F3FFF2">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:04:44 UTC</createdTime>
+<generatorID>7AB1B525-0568-A5D5-9C17-F72B7E3AABDA</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<referedAttribute>E8956200-42EF-BCA6-F9C4-59517F18EBF9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="355C3BA8-A623-ABA6-8058-8C95CA92EC54" name="TB_LOGRADOURO PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:10:24 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>5975F49C-A673-C76D-5B3D-31E27A8643AF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="872315ED-722A-753B-B7EE-0212DF039DFB" name="TB_USUARIO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>5EFCD7BA-B747-7B9F-EF1C-799374021E3C</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_USUARIO" id="420727A7-6629-1027-9F0C-26E933F9B460">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>6CA9A93C-A426-68DA-3027-E5E7C81B75C2</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOME" id="F74E2116-113D-4D4B-036A-64047F9ED128">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>4367D318-C1B9-111C-DAA5-AA18C33D6D3D</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SENHA" id="B3797F33-A4C4-1AF5-C30A-37B649C8C806">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>0CAFB38C-F1FD-76AB-4564-00F288D101C9</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250</dataTypeSize>
+<ownDataTypeParameters>250,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CADASTRO" id="B183CE4D-85B1-BC12-0811-4ABE915A7312">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>A111E978-C933-6F27-63FD-B5CD45FCCD54</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="EMAIL" id="2596F1BB-A1EA-946E-7F01-846E2FA41EF8">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>194EBC3F-0F6E-2B6B-DA80-4528D955D22E</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TELEFONE" id="0973C176-EBB4-088E-C6BA-3D2BA5571775">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>A5F4234C-3313-F2D4-FCA2-9CD3824E6F46</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_ENDERECO_ID_ENDERECO" id="27D616D6-6A8C-CEA9-05CF-603C828AE249">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>EE65809A-0A30-07F6-5C50-A38AA226EC2A</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1380F4F7-0EC6-702A-D1E5-AD39A7BA5969" referredColumn="233049C6-728D-1FA4-87CB-9144C8061BC1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="756E8EB7-26A3-E62A-7F26-F7A99415D50F" name="TB_USUARIO_PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>45B414C7-CD57-F0E3-3376-C1271A3E1F9C</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="420727A7-6629-1027-9F0C-26E933F9B460"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5ADE5292-01DB-F415-FF2B-2D36F0E3141D" name="TB_USUARIO_TB_ENDERECO_FK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>4F27CC0E-5887-4058-2E96-97F04705489E</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="27D616D6-6A8C-CEA9-05CF-603C828AE249"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

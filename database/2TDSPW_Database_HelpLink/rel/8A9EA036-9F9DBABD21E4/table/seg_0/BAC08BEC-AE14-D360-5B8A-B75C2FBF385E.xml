@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BAC08BEC-AE14-D360-5B8A-B75C2FBF385E" name="TB_AGENDAMENTO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>485073BA-8A41-DC82-12F5-0611FD9C38CE</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_AGENDAMENTO" id="C1A20989-AC3A-D203-605C-E532BB4884DE">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>4278BD46-931F-E46C-0265-9DA80F503E85</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO" id="C5DA0316-E599-C257-1A96-2B00892CECC6">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>93C36CA2-B25D-2485-40C1-4495BCF16730</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_AGENDAMENTO" id="D468A30D-B1CD-9CF4-056C-35DC7C92C16A">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>5358EA6A-67A1-E3BD-C97B-0C1C7D934767</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_DOACAO_ID_DOACAO" id="4A2092A8-7272-0B1E-9C87-9815EA98B8CB">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>654638F9-581A-3763-5402-B27AA5334360</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="55DF97B3-5E2C-3C43-7404-BC6008348650" referredColumn="5F25B456-BA6A-A5D3-7FD4-825BCC977B13"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="66178243-596F-C3F0-1FEC-EDDDEB159E2B" name="TB_AGENDAMENTO_PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>53977D95-65FC-5098-62F6-65461D9A9FD1</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C1A20989-AC3A-D203-605C-E532BB4884DE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8975257E-1E4A-EE1F-D2B8-29E5CA0078D8" name="TB_AGENDAMENTO__IDX">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>1CF961E0-CFE2-79EE-B132-192E7F56F722</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="4A2092A8-7272-0B1E-9C87-9815EA98B8CB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="706ADBBB-F7E5-716F-2308-BCCADF0D37CF" name="TB_AGENDAMENTO_TB_DOACAO_FK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>1CF961E0-CFE2-79EE-B132-192E7F56F722</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4A2092A8-7272-0B1E-9C87-9815EA98B8CB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

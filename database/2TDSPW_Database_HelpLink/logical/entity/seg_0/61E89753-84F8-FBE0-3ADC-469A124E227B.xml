@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="61E89753-84F8-FBE0-3ADC-469A124E227B" name="TB_VOLUNTARIADO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:30:06 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_VOLUNTARIADO" id="2A22BF9F-3CA7-7431-A49E-6B66F1BF44AC">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:44:07 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="HORAS_DEDICADAS" id="7324AAA7-ED28-8039-1355-D53B11D76F6F">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:44:12 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="HABILIDADES" id="029CED67-AA55-17BB-F3CD-BF71602B0FA2">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:45:10 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DT_PARTICIPACAO" id="FC71F1B5-9007-FC11-99D7-72C93049BCB4">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:45:23 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_USUARIO" id="CD3FC4DB-1668-8655-2DC4-AFBF7054989A">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:11:34 UTC</createdTime>
+<generatorID>417BE2BF-E59F-2F13-66B0-F7EC659BFA82</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<referedAttribute>6CA9A93C-A426-68DA-3027-E5E7C81B75C2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_INSTITUICAO" id="FEE54AB4-F2C3-74FF-6C19-13E998EABF0E">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:19:48 UTC</createdTime>
+<generatorID>CA228969-53EB-425D-1BFE-EB2EF4C563B2</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<referedAttribute>ED12B02E-A548-D5E5-D3D4-215E8642ADA6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="83500557-C29F-F53F-74B3-8818739E146A" name="TB_VOLUNTARIADO PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:44:14 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2A22BF9F-3CA7-7431-A49E-6B66F1BF44AC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

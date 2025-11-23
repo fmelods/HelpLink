@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="2TDSPW_Database_HelpLink" id="0F0475E3-6D64-98BA-0415-5CE2FCCE9834" version="3.5">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 21:18:25 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>0F0475E3-6D64-98BA-0415-5CE2FCCE9834</designId>
+</OSDM_Design>

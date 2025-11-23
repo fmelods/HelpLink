@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1B40318D-C6D0-EFE4-D5A3-2B12608F6435" name="TB_IMPACTO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-09 22:30:03 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_IMPACTO" id="F2E66DBF-03FC-03A7-416E-0B12923BA007">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:42:57 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PONTUACAO" id="D1FA4320-0993-48E7-D096-6BAB14757FFA">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:43:06 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="OBSERVACAO" id="3F6DDAD5-0C97-4B17-21F2-5DA72053912E">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:43:36 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250</dataTypeSize>
+<ownDataTypeParameters>250,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_DOACAO" id="5CAAF24B-0AAD-45B9-C75B-2BEEF76CCAF3">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:11:09 UTC</createdTime>
+<generatorID>04E598C1-52D2-7025-350A-5F06EAB51E3B</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<referedAttribute>EECD9BD4-36B5-33E2-B9F4-5FEF54F7A2C0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="72B7E5AE-7DFC-B302-CE2E-B2DECA946227" name="TB_IMPACTO PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:43:01 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F2E66DBF-03FC-03A7-416E-0B12923BA007</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

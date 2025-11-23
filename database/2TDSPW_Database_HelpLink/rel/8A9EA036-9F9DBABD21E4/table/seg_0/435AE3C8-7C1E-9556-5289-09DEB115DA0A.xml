@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="435AE3C8-7C1E-9556-5289-09DEB115DA0A" name="TB_IMPACTO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>1B40318D-C6D0-EFE4-D5A3-2B12608F6435</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_IMPACTO" id="5C8CF4DF-680E-F45E-C239-F82E14423397">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>F2E66DBF-03FC-03A7-416E-0B12923BA007</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PONTUACAO" id="42ED144B-7882-E6EC-5A10-417979937DDA">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>D1FA4320-0993-48E7-D096-6BAB14757FFA</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="OBSERVACAO" id="58627FD4-AE87-F516-5177-6232435D788B">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>3F6DDAD5-0C97-4B17-21F2-5DA72053912E</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250</dataTypeSize>
+<ownDataTypeParameters>250,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_DOACAO_ID_DOACAO" id="E3E0DAC7-7F5A-E721-64C5-DFCAA66C998A">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>5CAAF24B-0AAD-45B9-C75B-2BEEF76CCAF3</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="21AB8460-E945-6DD9-E473-73D137D696C4" referredColumn="5F25B456-BA6A-A5D3-7FD4-825BCC977B13"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8D8DC264-8F5D-3E5D-BE73-FEEE0F3FB8CB" name="TB_IMPACTO_PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>72B7E5AE-7DFC-B302-CE2E-B2DECA946227</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5C8CF4DF-680E-F45E-C239-F82E14423397"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="15CF1BED-2011-6728-D72D-727A8CEDBA94" name="TB_IMPACTO__IDX">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>04E598C1-52D2-7025-350A-5F06EAB51E3B</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="E3E0DAC7-7F5A-E721-64C5-DFCAA66C998A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E3F0D954-4B0D-E747-D747-F704AE3F892A" name="TB_IMPACTO_TB_DOACAO_FK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>04E598C1-52D2-7025-350A-5F06EAB51E3B</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E3E0DAC7-7F5A-E721-64C5-DFCAA66C998A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_15" directorySegmentName="seg_0" id="78CCE8C8-4E9A-8208-3A44-5F970AC7176C">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:09:59 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<sourcePk>5B61DFB7-19F6-3A0C-7C2F-96571845662A</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F90951FB-B646-227F-F9C5-645F7DBCE4E8</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2E1F5736-99D8-88B3-E272-B00A8C5BE5CA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

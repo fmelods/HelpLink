@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="59EFBB95-C52C-2319-2925-9809A76A63FA" name="TB_DOACAO_ITEM">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 09:56:44 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_DOACAO_ITEM" id="0B53C8AA-60D3-0955-60E7-190702C4105F">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:00:10 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="QTDE" id="995F9545-4B0D-C83E-18F1-3C4B4DC05FB3">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:00:24 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_DOACAO" id="B550F7E4-8126-0DD4-9FA9-0B87EF62AB92">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:18:15 UTC</createdTime>
+<generatorID>050D3A2A-CD0E-D6D5-2758-240C8FB85D9F</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<referedAttribute>EECD9BD4-36B5-33E2-B9F4-5FEF54F7A2C0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_ITEM" id="85F85A70-C4BF-DC91-A701-3B9CDD1D684A">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:18:45 UTC</createdTime>
+<generatorID>C1D7553B-3B06-E6A8-F48B-2828327CECDA</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<referedAttribute>C6CD6BBE-C1DB-C785-FACB-4761D213398A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="88A90723-B2CA-2402-42A4-AFC307034351" name="TB_DOACAO_ITEM PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:00:21 UTC</createdTime>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<engineerTo>
+<item key="8A9EA036-948B-D816-BF22-9F9DBABD21E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0B53C8AA-60D3-0955-60E7-190702C4105F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

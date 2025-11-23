@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A5A84A24-0F7B-7516-D379-D42B4AE9FA0D" name="TB_DOACAO">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>2E1F5736-99D8-88B3-E272-B00A8C5BE5CA</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_DOACAO" id="5F25B456-BA6A-A5D3-7FD4-825BCC977B13">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>EECD9BD4-36B5-33E2-B9F4-5FEF54F7A2C0</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STATUS" id="0C07BE52-5106-09E3-369D-6C306B8F9F94">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>C7F423D3-1A7B-ED25-0FD9-611B9D3EB92C</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_SOLICITACAO" id="C8C32315-65C2-47E5-34D7-CE08C3071567">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>77ECB50F-5B06-EF9E-5494-8AFD4C208292</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CONFIRMACAO" id="504A2B6F-8BEA-7401-731E-3677FE1D7956">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>E1BB8141-D546-C7E8-8CAE-4C70C4106877</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_USUARIO_ID_USUARIO" id="542C61D3-9F9B-DFAE-CE9C-031FFDFC3474">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>F429E74A-F8C8-F5B9-6887-71FFACE2FF31</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9E3413BB-DF94-6256-2BAA-8EDD8EAA7357" referredColumn="420727A7-6629-1027-9F0C-26E933F9B460"/>
+</associations>
+</Column>
+<Column name="TB_INSTITUICAO_ID_INSTITUICAO" id="04BCAB5C-E06D-15B6-C299-13BA2638D77A">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>03346CA6-AF22-E5EC-BCBE-6D6183267AE7</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6B10B758-E273-0CDB-6994-0A1575FA6DD5" referredColumn="7838BE57-6AEC-E361-7CF2-719BFF3AEF90"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="098BA021-FAC1-D173-274C-D9F45D3DF04D" name="TB_DOACAO_PK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>8C327A64-46D2-4542-8990-5999B5456AE3</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5F25B456-BA6A-A5D3-7FD4-825BCC977B13"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DA2B60BD-D205-B123-E681-0DD26B10E498" name="TB_DOACAO_TB_USUARIO_FK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>6A519B51-3AE4-67ED-6EE7-D973B9462183</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="542C61D3-9F9B-DFAE-CE9C-031FFDFC3474"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8A81E6F0-8E01-2E0A-F1EB-002F56797F12" name="TB_DOACAO_TB_INSTITUICAO_FK">
+<createdBy>melo</createdBy>
+<createdTime>2025-11-10 10:46:20 UTC</createdTime>
+<generatorID>78CCE8C8-4E9A-8208-3A44-5F970AC7176C</generatorID>
+<ownerDesignName>2TDSPW_Database_HelpLink</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="04BCAB5C-E06D-15B6-C299-13BA2638D77A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

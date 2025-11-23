@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878686371208",
+    "project_id": "helplinkapp2025",
+    "storage_bucket": "helplinkapp2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878686371208:android:4626b4e8f1ab355fb4ce3d",
+        "android_client_info": {
+          "package_name": "com.helplink.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABrjmcDGkrZfHGez25Rb_ozg3fR_he2sU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
