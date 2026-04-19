@@ -6,6 +6,8 @@
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License">
 </p>
 
+Link: https://hellplink-iot-dashboard.streamlit.app/
+
 ## 📋 Sobre o Projeto
 
 **HelpLink** é uma plataforma inovadora de gestão e monitoramento de doações para instituições e ONGs, desenvolvida como parte do **Global Solution 2025 - O Futuro do Trabalho** da FIAP. O sistema oferece um dashboard interativo e inteligente que facilita a conexão entre doadores e instituições beneficentes, promovendo transparência e eficiência no processo de doações.
